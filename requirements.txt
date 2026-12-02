@@ -1,0 +1,6 @@
+python-dotenv
+allure-python-commons
+pytest
+selenium
+requests
+allure-pytest
